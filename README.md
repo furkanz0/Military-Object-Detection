@@ -72,7 +72,7 @@ Best Class              Military Aircraft (85.9% Precision)
 
 Classes                 12 (tanks, aircraft, etc.)
 
-Training Time           ~32 hours (RTX 3050)
+Training Time           ~12 hours (RTX 5060)
 
 
 
@@ -84,11 +84,7 @@ Training Time           ~32 hours (RTX 3050)
 🧪 Live testing: Planned for v2.0
 
 
-✍️ Author
-Garvit Kanani
-📬 Email: garvitkanani@gmail.com
-🔗 LinkedIn: www.linkedin.com/in/garvit-kanani
-📁 GitHub: github.com/Garvitkanani
+
 
 
 🚀 Version
